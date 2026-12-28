@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+build/
+cache/
+keys.json
+.env
+*.docx
+*.pdf

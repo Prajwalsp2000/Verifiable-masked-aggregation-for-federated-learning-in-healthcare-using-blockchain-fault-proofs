@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: Checkable aggregation for small hospital federations
+type: software
+license: MIT
+authors:
+  - {family-names: S P, given-names: Prajwal, orcid: "https://orcid.org/0009-0009-1012-1440"}
+  - {family-names: Banakar, given-names: Bhagyalaxmi S, orcid: "https://orcid.org/0009-0008-9617-7906"}
+  - {family-names: H S, given-names: Shinila, orcid: "https://orcid.org/0009-0009-8219-3806"}
+  - {family-names: T R, given-names: Goutham, orcid: "https://orcid.org/0009-0000-5224-0485"}
+  - {family-names: A, given-names: Shwetha, orcid: "https://orcid.org/0009-0003-6409-3162"}
+
